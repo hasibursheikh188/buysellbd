@@ -258,6 +258,33 @@
     @media (max-width: 520px) {
       h1 { font-size: 27px; }
     }
+  .qr-preview-box {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .qr-preview-card {
+      display: inline-block;
+      max-width: 280px;
+      width: 100%;
+      background: #0b1120;
+      border: 1px solid #1e3a5f;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    .qr-preview-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .qr-preview-cap {
+      padding: 9px 12px;
+      font-size: 13px;
+      color: #cbd5e1;
+      background: #0f172a;
+      border-top: 1px solid #1e293b;
+    }
+    .qr-preview-cap b { color: #34d399; }
   </style>
 </head>
 <body>
@@ -381,8 +408,14 @@
         <span class="tag">Bangla QR</span>
         <span class="tag">Shop Wallet</span>
       </div>
-    </section>
 
+      <div class="qr-preview-box">
+        <div class="qr-preview-card">
+          <img src="qr-preview.jpg" alt="BUY SELL BD Bangla QR Payment Card Preview" loading="lazy" onerror="this.closest('.qr-preview-box').style.display='none'" />
+          <div class="qr-preview-cap"><b>বাংলা QR পেমেন্ট কার্ড:</b> অর্ডার বা ওয়ালেট রিচার্জের সময় বটের ভেতরে সরাসরি স্ক্যান করে পেমেন্ট করা যায়</div>
+        </div>
+      </div>
+    </section>
     <footer>
       © 2026 BUY SELL BD • Official Portal for @PlayPointHelpBD, @Geming_Shop_BDbot, @PlayPointHelpchatbot &amp; @BD_MediaTools_Bot
     </footer>
