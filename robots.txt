@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasibursheikh188.github.io/buysellbd/sitemap.xml
