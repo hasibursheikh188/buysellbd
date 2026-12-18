@@ -104,6 +104,7 @@
       background: #0b1120;
       color: #f8fafc;
       line-height: 1.65;
+      overflow-x: hidden;
     }
     .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 50px; }
 
@@ -111,7 +112,7 @@
       background: linear-gradient(145deg, #111c33, #0f172a);
       border: 1px solid #1e293b;
       border-radius: 24px;
-      padding: 34px 24px;
+      padding: 34px 20px;
       text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
@@ -145,8 +146,19 @@
       background: linear-gradient(90deg, #ffffff 0%, #a7f3d0 55%, #34d399 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      overflow-wrap: break-word;
     }
-    .sub { color: #cbd5e1; margin-top: 8px; font-size: 15.5px; max-width: 700px; margin-left: auto; margin-right: auto; }
+    .h1-handle {
+      display: block;
+      margin-top: 6px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      background: none;
+      -webkit-text-fill-color: #34d399;
+      word-break: break-word;
+    }
+    .sub { color: #cbd5e1; margin-top: 10px; font-size: 15.5px; max-width: 700px; margin-left: auto; margin-right: auto; }
 
     .btns {
       display: flex;
@@ -199,6 +211,7 @@
       font-weight: 700;
       font-size: 14px;
       text-decoration: none;
+      word-break: break-word;
     }
 
     /* প্যাকেজ ও বট স্ক্রিনশট গ্যালারি */
@@ -281,6 +294,7 @@
       font-size: 14.5px;
       color: #cbd5e1;
       border-bottom: 1px dashed #1e293b;
+      word-break: break-word;
     }
     .verify-box li:last-child { border-bottom: none; }
     .verify-box a { color: #38bdf8; text-decoration: none; font-weight: 600; }
@@ -366,7 +380,7 @@
     }
     .rule-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 14px;
       margin-top: 12px;
     }
@@ -401,6 +415,7 @@
       padding: 12px 15px;
       font-size: 14px;
       color: #fecaca;
+      word-break: break-word;
     }
     .warn-note b { color: #fca5a5; }
 
@@ -409,9 +424,11 @@
       margin-top: 38px;
       color: #64748b;
       font-size: 13px;
+      word-break: break-word;
     }
     @media (max-width: 520px) {
-      h1 { font-size: 25px; }
+      h1 { font-size: 26px; }
+      .h1-handle { font-size: 14.5px; }
     }
   </style>
 </head>
@@ -425,7 +442,10 @@
         onerror="this.style.display='none'"
       />
       <div><span class="badge">✅ অফিশিয়াল ও ভেরিফাইড শপ ও কমিউনিটি পোর্টাল</span></div>
-      <h1>BUY SELL BD (@Geming_Shop_BDbot) &amp; Play Point Help BD</h1>
+      <h1>
+        BUY SELL BD &amp; Play Point Help BD
+        <span class="h1-handle">@Geming_Shop_BDbot</span>
+      </h1>
       <p class="sub">
         বাংলাদেশের দ্রুততম ও বিশ্বস্ত ডিজিটাল স্টোর (Geming Shop BD) — Free Fire ডায়মন্ড UID টপ-আপ, PUBG UC, ভার্চুয়াল ওটিপি, টেলিগ্রাম স্টার ক্যাশআউট, AI সাপোর্ট ও ফটো টুলস ২৪/৭।
       </p>
